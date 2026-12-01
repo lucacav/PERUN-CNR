@@ -1,4 +1,5 @@
-# PERUN-CNR
+# CNR@PERUN
+
 Welcome to the repository containing the main results obtained by the Institute of Applied Mathematics and Information Technologies [(IMATI)](https://www.imati.cnr.it/) and the Institute for High-Performance Computing and Networks [(ICAR)](https://www.icar.cnr.it) of the National Research Council of Italy [(CNR)](https://www.cnr.it). All the content has been prepared within the framework of Project PERUN and contain both software products and dissemination/scientific material.  
 
 
@@ -12,12 +13,27 @@ The repo contains:
 
 - *papers*: "official" repositories for the research papers developed within the project and documenting the scientific advancements. 
 
-To clone this repository (including the various submodules):
+To clone the entire repository (including the various submodules):
 
 ```bash
 git clone --recurse-submodules https://github.com/lucacav/PERUN-CNR.git
 ```
 
+To clone only the tools: 
+
+```bash
+git clone https://github.com/lucacav/PERUN-CNR.git
+cd PERUN-CNR
+git submodule update --init --recursive -- tools/
+```
+
+The majority of papers containing codes or ideas that contributed to the various PERUN tools have an associated repository, which is reported as a link within the `[REPO]` tag. All the related repositories can be cloned as well from this repo with: 
+
+```bash
+git clone https://github.com/lucacav/PERUN-CNR.git
+cd PERUN-CNR
+git submodule update --init --recursive -- papers/
+```
 ## Research Papers
 
 G. Benedetti, L. Caviglione, C. Comito, A. Falcone, M. Guarascio, "Deobfuscation of JavaScript Code and Identification of Security Weaknesses Through Large Language Models", Future Generation Computer Systems, Vol. 179, June 2026. [[DOI](https://doi.org/10.1016/j.future.2025.108318)], [[OA PAPER](https://www.sciencedirect.com/science/article/pii/S0167739X25006120)], [[REPO](https://github.com/giacomobenedetti/LLM-for-js-deobf)].
