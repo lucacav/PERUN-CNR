@@ -27,8 +27,7 @@ A. Rullo, E. Cambiaso, M. Guarascio, "Detecting the Invisible Without Knowledge:
 
 L. Caviglione, M. Guarascio, A. Liguori, F. Scala, B. Valente, "A Semi-Supervised Few-Shot Framework for Detecting Stealth Malicious Network Traﬃc", Machine Learning, Vo. 115, No. 12, October 2026. [[DOI](https://doi.org/10.1007/s10994-026-07190-z)], [[PAPER](https://link.springer.com/article/10.1007/s10994-026-07190-z)], [[OA PAPER](https://zenodo.org/records/24081846)] [[REPO](https://github.com/Franco7Scala/StealthAttackDetection)].
 
-F. Pasqualatto, L. Caviglione, M. Guarascio, A. Liguori, G. Manco, E. Ritacco, A. Rullo, "MalARN: an Adversarial Reconstruction Network for Improving Detection of Evolving Malware”, 28th International Symposium
-on Methodologies for Intelligent Systems (ISMIS), Lyon, France, July 2026, pp. 93 - 103. [[DOI](https://doi.org/10.1007/978-3-032-32643-0_9)], [[PAPER](https://link.springer.com/chapter/10.1007/978-3-032-32643-0_9)], [[OA PAPER](https://zenodo.org/records/23213274)], [[REPO](https://github.com/0x13enny/MalConv)].
+F. Pasqualatto, L. Caviglione, M. Guarascio, A. Liguori, G. Manco, E. Ritacco, A. Rullo, "MalARN: an Adversarial Reconstruction Network for Improving Detection of Evolving Malware”, 28th International Symposium on Methodologies for Intelligent Systems (ISMIS), Lyon, France, July 2026, pp. 93 - 103. [[DOI](https://doi.org/10.1007/978-3-032-32643-0_9)], [[PAPER](https://link.springer.com/chapter/10.1007/978-3-032-32643-0_9)], [[OA PAPER](https://zenodo.org/records/23213274)], [[REPO](https://github.com/0x13enny/MalConv)].
 
 G. Benedetti, L. Caviglione, M. Choraś, M. Guarascio, A. Liguori, G. Manco, A. Rullo, “Days of Future Past: Towards Robust Detection of Malware Variants via LLM-based Embedding Generation”, Workshop on the use of Large Language Models for Cybersecurity (LLM4Sec), within the IEEE International Conference on Data Mining (ICDM), Washington DC, USA, November 2025, pp. 1230 - 1237. [[DOI](https://doi.org/10.1109/ICDMW69685.2025.00145)], [[PAPER](https://ieeexplore.ieee.org/abstract/document/11416119/)], [[OA PAPER](https://zenodo.org/records/23214081)], [[REPO](https://github.com/Angielica/LLM4MalGen)].
 
@@ -38,7 +37,13 @@ B. Valente, S. L. Sanna, L. Caviglione, M. Guarascio, "Data-Eﬃcient Detection 
 S. L. Sanna, B. Valente, M. Choraś, L. Caviglione, M. Guarascio, "Stegomalware Detection in the Deepfake Era", Workshop on Emerging Problems in Disinformation Analysis (DisA), within the IEEE International Conference on Big Data, Phoenix, Arizona, USA, December 2026. [**TO APPEAR**]. 
 
 
+## Copyrights and Contacts
 
+The code and the research papers belong to their respective authors. Please, feel free to contact the members of CNR participating in PERUN:
+
+- Luca Caviglione (luca.caviglione[AT]ge.imati.cnr.it)
+- Massimo Guarascio (massimo.guarascio[AT]icar.cnr.it)
+- Silvia Lucia Sanna (silvialuciasanna[AT]cnr.it)
 
 ## Funding
 
