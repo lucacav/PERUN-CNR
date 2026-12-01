@@ -4,3 +4,9 @@
 [submodule "tools/PERUN-STEGODETECTOR-IMG"]
 	path = tools/PERUN-STEGODETECTOR-IMG
 	url = https://github.com/massimo-guarascio/PERUN-STEGODETECTOR-IMG
+[submodule "papers/FGCS-jsdeobf"]
+	path = papers/FGCS-jsdeobf
+	url = https://github.com/giacomobenedetti/LLM-for-js-deobf
+[submodule "papers/ML-stealthnet"]
+	path = papers/ML-stealthnet
+	url = https://github.com/Franco7Scala/StealthAttackDetection
