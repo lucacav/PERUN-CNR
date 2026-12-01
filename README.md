@@ -8,9 +8,9 @@ The repository is organized in folders grouping results. The software is synced 
 
 The repo contains: 
 
-- tools: software prepared during the research and tweaked only with data and functionalities needed to implement the PERUN-STEGODETECTOR (for images and stealth network traffic) and the PERUN-GENERATOR (for deobfuscating code, and produce examples).
+- *tools*: software prepared during the research and tweaked only with data and functionalities needed to implement the PERUN-STEGODETECTOR (for images and stealth network traffic) and the PERUN-GENERATOR (for deobfuscating code, and produce examples).
 
-- papers: "official" repositories for the research papers developed within the project and documenting the scientific advancements. 
+- *papers*: "official" repositories for the research papers developed within the project and documenting the scientific advancements. 
 
 To clone this repository (including the various submodules):
 
@@ -20,9 +20,22 @@ git clone --recurse-submodules https://github.com/lucacav/PERUN-CNR.git
 
 ## Research Papers
 
-G. Benedetti, L. Caviglione, C. Comito, A. Falcone, M. Guarascio, "Deobfuscation of JavaScript Code and Identification of Security Weaknesses Through Large Language Models", Future Generation Computer Systems, Vol. 179, June 2026. [[DOI](https://doi.org/10.1016/j.future.2025.108318)], [[OPEN ACCESS PAPER](https://www.sciencedirect.com/science/article/pii/S0167739X25006120)], [[REPO](https://github.com/giacomobenedetti/LLM-for-js-deobf)].
+G. Benedetti, L. Caviglione, C. Comito, A. Falcone, M. Guarascio, "Deobfuscation of JavaScript Code and Identification of Security Weaknesses Through Large Language Models", Future Generation Computer Systems, Vol. 179, June 2026. [[DOI](https://doi.org/10.1016/j.future.2025.108318)], [[OA PAPER](https://www.sciencedirect.com/science/article/pii/S0167739X25006120)], [[REPO](https://github.com/giacomobenedetti/LLM-for-js-deobf)].
 
-L. Caviglione, M. Guarascio, A. Liguori, F. Scala, B. Valente, "A Semi-Supervised Few-Shot Framework for Detecting Stealth Malicious Network Traﬃc", Machine Learning, Vo. 115, No. 12, October 2026. [[DOI](https://doi.org/10.1007/s10994-026-07190-z)], [[PAPER](https://link.springer.com/article/10.1007/s10994-026-07190-z)], [[OPEN ACCESS PAPER](https://zenodo.org/records/24081846)] [[REPO](https://github.com/Franco7Scala/StealthAttackDetection)].
+L. Caviglione, M. Guarascio, A. Liguori, F. Scala, B. Valente, "A Semi-Supervised Few-Shot Framework for Detecting Stealth Malicious Network Traﬃc", Machine Learning, Vo. 115, No. 12, October 2026. [[DOI](https://doi.org/10.1007/s10994-026-07190-z)], [[PAPER](https://link.springer.com/article/10.1007/s10994-026-07190-z)], [[OA PAPER](https://zenodo.org/records/24081846)] [[REPO](https://github.com/Franco7Scala/StealthAttackDetection)].
+
+F. Pasqualatto, L. Caviglione, M. Guarascio, A. Liguori, G. Manco, E. Ritacco, A. Rullo, "MalARN: an Adversarial Reconstruction Network for Improving Detection of Evolving Malware”, 28th International Symposium
+on Methodologies for Intelligent Systems (ISMIS), Lyon, France, July 2026, pp. 93 - 103. [[DOI](https://doi.org/10.1007/978-3-032-32643-0_9)], [[PAPER](https://link.springer.com/chapter/10.1007/978-3-032-32643-0_9)], [[OA PAPER](https://zenodo.org/records/23213274)], [[REPO](https://github.com/0x13enny/MalConv)].
+
+G. Benedetti, L. Caviglione, M. Choraś, M. Guarascio, A. Liguori, G. Manco, A. Rullo, “Days of Future Past: Towards Robust Detection of Malware Variants via LLM-based Embedding Generation”, Workshop on the use of Large Language Models for Cybersecurity (LLM4Sec), within the IEEE International Conference on Data Mining (ICDM), Washington DC, USA, November 2025, pp. 1230 - 1237. [[DOI](https://doi.org/10.1109/ICDMW69685.2025.00145)], [[PAPER](https://ieeexplore.ieee.org/abstract/document/11416119/)], [[OA PAPER](https://zenodo.org/records/23214081)], [[REPO](https://github.com/Angielica/LLM4MalGen)].
+
+B. Valente, S. L. Sanna, L. Caviglione, M. Guarascio, "Data-Eﬃcient Detection of Stegomalware in Real and AI-Generated Fake News", 2nd International Workshop on Sustainable Artificial Intelligence for addressing Online Information Disorder (SAI4OID), within the European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases (ECML PKDD 2026), Naples, Italy, September 2026. [**TO APPEAR**], [[REPO](https://github.com/bernardo9830/StegoDetector
+)].
+
+
+S. L. Sanna, B. Valente, M. Choraś, L. Caviglione, M. Guarascio, "Stegomalware Detection in the Deepfake Era", Workshop on Emerging Problems in Disinformation Analysis (DisA), within the IEEE International Conference on Big Data, Phoenix, Arizona, USA, December 2026. [**TO APPEAR**]. 
+
+
 
 ## Funding
 

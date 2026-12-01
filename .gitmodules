@@ -10,3 +10,12 @@
 [submodule "papers/ML-stealthnet"]
 	path = papers/ML-stealthnet
 	url = https://github.com/Franco7Scala/StealthAttackDetection
+[submodule "papers/MalARN"]
+	path = papers/MalARN
+	url = https://github.com/0x13enny/MalConv
+[submodule "papers/LLM4MalGen"]
+	path = papers/LLM4MalGen
+	url = https://github.com/Angielica/LLM4MalGen
+[submodule "papers/DISA-stegodetector"]
+	path = papers/DISA-stegodetector
+	url = https://github.com/bernardo9830/StegoDetector
