@@ -22,6 +22,9 @@ git clone --recurse-submodules https://github.com/lucacav/PERUN-CNR.git
 
 G. Benedetti, L. Caviglione, C. Comito, A. Falcone, M. Guarascio, "Deobfuscation of JavaScript Code and Identification of Security Weaknesses Through Large Language Models", Future Generation Computer Systems, Vol. 179, June 2026. [[DOI](https://doi.org/10.1016/j.future.2025.108318)], [[OA PAPER](https://www.sciencedirect.com/science/article/pii/S0167739X25006120)], [[REPO](https://github.com/giacomobenedetti/LLM-for-js-deobf)].
 
+A. Rullo, E. Cambiaso, M. Guarascio, "Detecting the Invisible Without Knowledge: Unsupervised Packet-based Real-time Detection of Slow DoS Attacks", Applied Soft Computing, Vol. 202, Part A, October 2026. [[DOI](https://doi.org/10.1016/j.asoc.2026.115796)], [[OA PAPER](https://www.sciencedirect.com/science/article/pii/S1568494626012445)].
+
+
 L. Caviglione, M. Guarascio, A. Liguori, F. Scala, B. Valente, "A Semi-Supervised Few-Shot Framework for Detecting Stealth Malicious Network Traﬃc", Machine Learning, Vo. 115, No. 12, October 2026. [[DOI](https://doi.org/10.1007/s10994-026-07190-z)], [[PAPER](https://link.springer.com/article/10.1007/s10994-026-07190-z)], [[OA PAPER](https://zenodo.org/records/24081846)] [[REPO](https://github.com/Franco7Scala/StealthAttackDetection)].
 
 F. Pasqualatto, L. Caviglione, M. Guarascio, A. Liguori, G. Manco, E. Ritacco, A. Rullo, "MalARN: an Adversarial Reconstruction Network for Improving Detection of Evolving Malware”, 28th International Symposium
@@ -32,8 +35,8 @@ G. Benedetti, L. Caviglione, M. Choraś, M. Guarascio, A. Liguori, G. Manco, A. 
 B. Valente, S. L. Sanna, L. Caviglione, M. Guarascio, "Data-Eﬃcient Detection of Stegomalware in Real and AI-Generated Fake News", 2nd International Workshop on Sustainable Artificial Intelligence for addressing Online Information Disorder (SAI4OID), within the European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases (ECML PKDD 2026), Naples, Italy, September 2026. [**TO APPEAR**], [[REPO](https://github.com/bernardo9830/StegoDetector
 )].
 
-
 S. L. Sanna, B. Valente, M. Choraś, L. Caviglione, M. Guarascio, "Stegomalware Detection in the Deepfake Era", Workshop on Emerging Problems in Disinformation Analysis (DisA), within the IEEE International Conference on Big Data, Phoenix, Arizona, USA, December 2026. [**TO APPEAR**]. 
+
 
 
 
